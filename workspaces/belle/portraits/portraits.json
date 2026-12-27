@@ -1,0 +1,19 @@
+{
+  "size": [
+    456,
+    1400
+  ],
+  "eyeline": 0.117,
+  "placement": {
+    "": {
+      "centre": 0.54,
+      "eyes": 0.117,
+      "scale": 1.05
+    },
+    "daylight": {
+      "centre": 0.5,
+      "eyes": 0.1,
+      "scale": 1.08
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "size": [
+    777,
+    1152
+  ],
+  "eyeline": 0.197,
+  "placement": {
+    "": {
+      "centre": 0.69,
+      "eyes": 0.197,
+      "scale": 1.368
+    },
+    "rhapsody": {
+      "centre": 0.447,
+      "eyes": 0.194,
+      "scale": 1.269
+    }
+  }
+}

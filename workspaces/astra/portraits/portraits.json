@@ -1,0 +1,19 @@
+{
+  "size": [
+    703,
+    1218
+  ],
+  "eyeline": 0.135,
+  "placement": {
+    "": {
+      "centre": 0.45,
+      "eyes": 0.135,
+      "scale": 1.355
+    },
+    "chandelier": {
+      "centre": 0.46,
+      "eyes": 0.154,
+      "scale": 1.322
+    }
+  }
+}

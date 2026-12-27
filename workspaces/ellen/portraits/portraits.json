@@ -1,0 +1,19 @@
+{
+  "size": [
+    958,
+    1128
+  ],
+  "eyeline": 0.133,
+  "placement": {
+    "": {
+      "centre": 0.606,
+      "eyes": 0.133,
+      "scale": 1.335
+    },
+    "campus": {
+      "centre": 0.444,
+      "eyes": 0.09,
+      "scale": 1.082
+    }
+  }
+}

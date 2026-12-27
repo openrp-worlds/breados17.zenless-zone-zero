@@ -1,0 +1,19 @@
+{
+  "size": [
+    509,
+    1400
+  ],
+  "eyeline": 0.1,
+  "placement": {
+    "": {
+      "centre": 0.418,
+      "eyes": 0.1,
+      "scale": 1.146
+    },
+    "crane": {
+      "centre": 0.407,
+      "eyes": 0.086,
+      "scale": 1.149
+    }
+  }
+}

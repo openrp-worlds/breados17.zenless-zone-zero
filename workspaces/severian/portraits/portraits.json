@@ -1,0 +1,19 @@
+{
+  "size": [
+    1099,
+    1356
+  ],
+  "eyeline": 0.11,
+  "placement": {
+    "": {
+      "centre": 0.555,
+      "eyes": 0.11,
+      "scale": 1.317
+    },
+    "suit": {
+      "centre": 0.512,
+      "eyes": 0.081,
+      "scale": 1.291
+    }
+  }
+}

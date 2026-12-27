@@ -1,0 +1,19 @@
+{
+  "size": [
+    873,
+    1201
+  ],
+  "eyeline": 0.095,
+  "placement": {
+    "": {
+      "centre": 0.68,
+      "eyes": 0.095,
+      "scale": 1.119
+    },
+    "discordant": {
+      "centre": 0.357,
+      "eyes": 0.16,
+      "scale": 1.247
+    }
+  }
+}

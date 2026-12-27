@@ -1,0 +1,19 @@
+{
+  "size": [
+    1590,
+    1130
+  ],
+  "eyeline": 0.1,
+  "placement": {
+    "": {
+      "centre": 0.45,
+      "eyes": 0.1,
+      "scale": 1.332
+    },
+    "moonlight": {
+      "centre": 0.567,
+      "eyes": 0.095,
+      "scale": 1.736
+    }
+  }
+}

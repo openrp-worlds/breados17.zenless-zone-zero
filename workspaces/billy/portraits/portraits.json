@@ -1,0 +1,19 @@
+{
+  "size": [
+    749,
+    1201
+  ],
+  "eyeline": 0.135,
+  "placement": {
+    "": {
+      "centre": 0.5,
+      "eyes": 0.135,
+      "scale": 1.468
+    },
+    "starlight": {
+      "centre": 0.508,
+      "eyes": 0.18,
+      "scale": 1.435
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "outfits": {
+    "starlight": "a dark armored suit with a red scarf, a white fur collar and a horned mask (the Starlight Knight suit, for shows and for fights he wants to look right)"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "starlight-neutral": {
+      "look": "calm, the everyday face"
+    }
+  }
+}

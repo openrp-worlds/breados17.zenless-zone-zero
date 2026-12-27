@@ -1,0 +1,19 @@
+{
+  "size": [
+    855,
+    1143
+  ],
+  "eyeline": 0.124,
+  "placement": {
+    "": {
+      "centre": 0.686,
+      "eyes": 0.124,
+      "scale": 1.264
+    },
+    "soldier0": {
+      "centre": 0.475,
+      "eyes": 0.105,
+      "scale": 1.229
+    }
+  }
+}

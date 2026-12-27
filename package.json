@@ -1,0 +1,39 @@
+{
+  "name": "zenless-zone-zero",
+  "displayName": "Zenless Zone Zero",
+  "version": "1.1.1",
+  "description": "New Eridu, the last city, four days before Gilded Carrot Day. A video store on Sixth Street, the Hollows at the end of the metro line, and the islands above the clouds. You are Wise, who runs the shop with his sister Belle.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openrp-worlds/breados17.zenless-zone-zero.git"
+  },
+  "private": true,
+  "kazusa": {
+    "cover": "shared/cover.webp",
+    "avatar": "shared/avatar.webp",
+    "systemAgent": "fairy",
+    "defaultCharacters": [
+      "belle",
+      "nicole",
+      "anby",
+      "billy",
+      "miyabi"
+    ],
+    "defaultUserCharacter": "wise",
+    "config": {
+      "welcome": [
+        "Good morning, Master. This is Fairy. It is 27 December, 08:00, four days before Gilded Carrot Day, and time is standing still.",
+        "Notice: the Second Assistant is awake before nine, which is suspicious. Three tapes are overdue. Someone has been knocking on the shutter for six minutes and says she can explain. Please pick a speed at the top of the screen to start the day.",
+        "If you wish to change something in this world, tell me. I will do it at once and mention it for weeks."
+      ],
+      "user": {
+        "id": "user:wise",
+        "name": "Wise"
+      },
+      "world": {
+        "title": "Zenless Zone Zero",
+        "summary": "New Eridu, the last great city, the Hollows that eat at it, and a video store on Sixth Street."
+      }
+    }
+  }
+}

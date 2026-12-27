@@ -1,0 +1,13 @@
+{
+  "outfits": {
+    "soldier0": "dark silver combat gear with an orange scarf, a headband, and a long, broad blade (the old gear of Soldier 0, for when that past has to be used)"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "calm, the everyday face"
+    },
+    "soldier0-neutral": {
+      "look": "calm, the everyday face"
+    }
+  }
+}

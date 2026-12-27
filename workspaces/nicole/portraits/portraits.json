@@ -1,0 +1,19 @@
+{
+  "size": [
+    643,
+    1140
+  ],
+  "eyeline": 0.14,
+  "placement": {
+    "": {
+      "centre": 0.77,
+      "eyes": 0.14,
+      "scale": 1.365
+    },
+    "cutie": {
+      "centre": 0.423,
+      "eyes": 0.115,
+      "scale": 1.1
+    }
+  }
+}
